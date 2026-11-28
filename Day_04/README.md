@@ -20,15 +20,15 @@ What's the one-word name for the context that lets a formula see a single row's 
 
 ## 💡 Solution:
 
-Row Context: The Thing a Measure Doesn't Have
+**Row Context: The Thing a Measure Doesn't Have**
 
 DAX has two evaluation contexts:
 
-Row Context: It means the formula is working on one specific row and can access that row's values.
+**Row Context:** It means the formula is working on one specific row and can access that row's values.
 
 It is active in calculated columns, `SUMX`, and `FILTER`. That's why Revenue minus Cost works as a calculated column: DAX evaluates it row by row.
 
-Filter Context: It determines which rows are visible during a calculation. It comes from visuals, slicers, and `CALCULATE`.
+**Filter Context:** It determines which rows are visible during a calculation. It comes from visuals, slicers, and `CALCULATE`.
 
 A measure has no row context. It only has filter context. So, when a measure uses `sales[Revenue]`, DAX has no current row to identify which Revenue value to use.
 
@@ -42,7 +42,7 @@ Or using `SUMX` to perform the calculation row by row:
 
 **The bonus:**
 
-The one-word answer is Row Context.
+The one-word answer is **Row Context**.
 
 ## ⭐ Key Takeaways:
 
