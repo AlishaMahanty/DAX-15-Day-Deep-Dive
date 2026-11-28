@@ -18,9 +18,9 @@ Name one situation where a calculated column is genuinely the right choice.
 
 ## 💡 Solution:
 
-Calculated Column vs Measure: Where the Cost Hides
+**Calculated Column vs Measure: Where the Cost Hides**
 
-The main difference is when each one is calculated.
+The main difference is **when each one is calculated**.
 
 A calculated column is computed during data refresh. Its result is physically stored in the data model, with one value for every row. It increases file size and memory usage and is recomputed on every refresh.
 
