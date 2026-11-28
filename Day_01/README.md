@@ -18,7 +18,7 @@ In one line, when would you build a calculated column instead of a measure?
 
 ## 💡 Solution:
 
-Why one measure shows a different number in every row
+**Why one measure shows a different number in every row**
 
 The invisible thing is **Filter Context**.
 
@@ -41,7 +41,7 @@ This is one of the fundamental concepts behind DAX.
 
 **The bonus:**
 
-Use a measure for aggregations that should respond to slicers and visual filters. Use a calculated column for row-level values that need to be stored and used for filtering or relationships.
+Use a **measure** for aggregations that should respond to slicers and visual filters. Use a **calculated column** for row-level values that need to be stored and used for filtering or relationships.
 
 For example,
 
