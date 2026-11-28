@@ -22,7 +22,7 @@ Write the correct one-line formula.
 
 ## 💡 Solution:
 
-`SUM` vs `SUMX`: Why the Order of Operations Matters
+**`SUM` vs `SUMX`: Why the Order of Operations Matters**
 
 `SUM(Quantity) * SUM(Price)` multiplies two grand totals. It does not calculate revenue for each sale separately, so it mixes values from unrelated rows.
 
@@ -35,7 +35,7 @@ But `SUM(Quantity) * SUM(Price)` gives:
 
 (10 + 2) × (50 + 500) = ₹6,600.
 
-The correct function is SUMX.
+The correct function is **SUMX**.
 
 `SUMX` is an iterator. It performs the calculation row by row and then adds all the results.
 
