@@ -4,7 +4,7 @@
 
 This is a common interview question:
 
-"Write a measure for year-over-year sales growth %."
+Write a measure for year-over-year sales growth %.
 
 Many candidates overcomplicate it by using calculated columns or manual date calculations.
 
