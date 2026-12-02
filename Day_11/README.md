@@ -18,7 +18,7 @@ India's financial year starts in April, not January. How do you tell the functio
 
 ## 💡 Solution:
 
-### YTD: The Running Total in One Function
+**YTD: The Running Total in One Function**
 
 The answer is **TOTALYTD()**.
 
