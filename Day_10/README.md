@@ -39,7 +39,7 @@ Selection: 1 January to 5 December 2023
 
 **The bonus:**
 
-`DATEADD` is the **Queen** because it can move in any direction, by any unit and number of steps, while following the selected date range.
+`DATEADD` is the Queen because it can move in any direction, by any unit and number of steps, while following the selected date range.
 
 ## ⭐ Key Takeaways:
 
