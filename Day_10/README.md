@@ -20,9 +20,9 @@ If `SAMEPERIODLASTYEAR` is the King in chess, which piece is `DATEADD`, and why?
 
 Think of the three time-intelligence functions as chess pieces:
 
-- **SAMEPERIODLASTYEAR = King:** Moves exactly one year back, keeping the same period.
-- **DATEADD = Queen:** Moves in any direction, by any unit and number of steps, while following your selected date range exactly.
-- **PARALLELPERIOD = Queen's cousin:** Ignores the exact selected date range and returns the entire parent period.
+- SAMEPERIODLASTYEAR = King: Moves exactly one year back, keeping the same period.
+- DATEADD = Queen: Moves in any direction, by any unit and number of steps, while following your selected date range exactly.
+- PARALLELPERIOD = Queen's cousin: Ignores the exact selected date range and returns the entire parent period.
 
 **The worked example:**
 
