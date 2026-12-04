@@ -27,21 +27,21 @@ Each day includes:
 
 | Day | Topic | Key Concepts |
 |---|---|---|
-| [Day 01](./Day_01) | Filter Context | Dynamic measure evaluation, visual filters |
-| [Day 02](./Day_02) | Calculated Columns vs Measures | Calculation timing, model size, performance |
-| [Day 03](./Day_03) | SUM vs SUMX | Aggregation, iterator functions, row-by-row calculations |
-| [Day 04](./Day_04) | Row Context vs Filter Context | DAX evaluation contexts |
-| [Day 05](./Day_05) | CALCULATE and ALL | Filter context modification, percentage contribution |
-| [Day 06](./Day_06) | Context Transition | Implicit CALCULATE, row-to-filter context conversion |
-| [Day 07](./Day_07) | FILTER Function | Table filtering, measure-based conditions |
-| [Day 08](./Day_08) | Time Intelligence and Date Table | Calendar table, time intelligence prerequisites |
-| [Day 09](./Day_09) | SAMEPERIODLASTYEAR | Previous year sales, YoY growth percentage |
-| [Day 10](./Day_10) | DATEADD vs PARALLELPERIOD | Exact-period and full-period comparisons |
-| [Day 11](./Day_11) | Year-to-Date (YTD) | Running totals, fiscal year, MTD and QTD |
-| [Day 12](./Day_12) | VAR and RETURN | Variables, code readability, optimization |
-| [Day 13](./Day_13) | SWITCH Function | Conditional logic, dynamic KPI selection |
-| [Day 14](./Day_14) | Dynamic Benchmark Selection | Disconnected tables, SELECTEDVALUE, dynamic targets |
-| [Day 15](./Day_15) | Common DAX Mistakes and Recap | DIVIDE, error handling, debugging |
+| Day 01 | Filter Context | Dynamic measure evaluation, visual filters |
+| Day 02 | Calculated Columns vs Measures | Calculation timing, model size, performance |
+| Day 03 | SUM vs SUMX | Aggregation, iterator functions, row-by-row calculations |
+| Day 04 | Row Context vs Filter Context | DAX evaluation contexts |
+| Day 05 | CALCULATE and ALL | Filter context modification, percentage contribution |
+| Day 06 | Context Transition | Implicit CALCULATE, row-to-filter context conversion |
+| Day 07 | FILTER Function | Table filtering, measure-based conditions |
+| Day 08 | Time Intelligence and Date Table | Calendar table, time intelligence prerequisites |
+| Day 09 | SAMEPERIODLASTYEAR | Previous year sales, YoY growth percentage |
+| Day 10 | DATEADD vs PARALLELPERIOD | Exact-period and full-period comparisons |
+| Day 11 | Year-to-Date (YTD) | Running totals, fiscal year, MTD and QTD |
+| Day 12 | VAR and RETURN | Variables, code readability, optimization |
+| Day 13 | SWITCH Function | Conditional logic, dynamic KPI selection |
+| Day 14 | Dynamic Benchmark Selection | Disconnected tables, SELECTEDVALUE, dynamic targets |
+| Day 15 | Common DAX Mistakes and Recap | DIVIDE, error handling, debugging |
 
 ## 🧠 Key Learnings
 
